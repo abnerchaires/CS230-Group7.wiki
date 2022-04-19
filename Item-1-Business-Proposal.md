@@ -22,7 +22,7 @@ The value of this company is to help those who are in need. Most inventions are 
 What impact will the startup have on the hearing and speech impaired community?
 How will we be different from those already trying to do the same thing?
 
-### **External Opportunities**
+## **External Opportunities**
 
 Co-Marketing - Companies like Apple or Samsung would be a great chance for external opportunities. This app will work great on any mobile device and can be a great tool for everyday use for those that have a hearing or speaking impairment.  
 
@@ -30,7 +30,7 @@ Funding - Federal and State governments may provide an opportunity for funding, 
 
 Special conferences to present your product/service - The J.P. Morgan Healthcare Conference is a great way to present our products and services. This conference will give us a chance to put our product in front of investors and it could be a great opportunity to present our product to the market. 
 
-#### **Team**
+## **Team**
 Abner -
 
 Abner Chaires serves as the Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and is an avid music enthusiast. 
@@ -46,4 +46,39 @@ Immad Arshad serves as the head of the IT department. He is in charge of maintai
 Tommy -
 
 Tommy Thai serves as the head of the Software Development of Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
+
+## **Strategy**
+
+Year 1 -
+Sign Recognition - 
+
+      i. Increase the accuracy of the software’s recognition of sign language and Voice Recognition 
+
+     ii. Revenue - Reach out and find more sponsorship opportunities for app development
+
+    iii. Reach out to investor for Series A funding
+
+Year 2 - 
+      
+      i. Hire more engineers to create the Voice User Interface and work on sign language recognition.
+
+     ii. Speed up the loading time for voice recognition and upload of sign language video by 50%.
+
+    iii. Dry run of the software and collect data from potential users.
+
+     iv. Show progress to investors and collect funds for Series B.
+ 
+Year 3 -
+
+      i. Reduce error rate of software by 30%
+
+     ii. Release app in a beta format
+
+    iii. Create prototype which is affordable and convenient for the users
+
+     iv. Test product and collect data from users.
+
+      v. Deploy product
+ 
+     vi. Show progress to investors and collect funds for Series C.
 
