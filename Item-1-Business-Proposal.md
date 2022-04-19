@@ -5,7 +5,7 @@
 
 Our goal is to create an app that will aid people who are hearing impaired or deaf. By creating this app, it will allow people with these impairments to communicate freely without trouble.
 
- **Where did your idea come from ( a class, a job, a need)? - **
+ **Where did your idea come from? - **
 
 Our idea came from a need. A lot of people do not know sign language and may never learn sign language. Some people may not even have the voice to speak what they think. We figured why not remove the problem as a whole and create an app that could translate words into sign language for us, and vice versa, removing the whole problem of people not knowing sign language.
 
