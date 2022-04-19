@@ -1,1 +1,49 @@
-<placeholder>
+# **Company Name**
+  Signology
+## **Long-Term Vision Statement**
+ **What are the goals? -** 
+
+Our goal is to create an app that will aid people who are hearing impaired or deaf. By creating this app, it will allow people with these impairments to communicate freely without trouble.
+
+ **Where did your idea come from ( a class, a job, a need)? - **
+
+Our idea came from a need. A lot of people do not know sign language and may never learn sign language. Some people may not even have the voice to speak what they think. We figured why not remove the problem as a whole and create an app that could translate words into sign language for us, and vice versa, removing the whole problem of people not knowing sign language.
+
+ **What is the purpose, values and mission?**
+
+Our purpose is to create a better environment for those with hearing impairments, we want everyone to be able to speak freely as they want and to speak to anyone they want. We value everyone’s abilities, we want to provide enough resources for those that need them. 
+
+Our mission is to decrease the difficulty of communication for those who are less fortunate. 
+
+The value of this company is to help those who are in need. Most inventions are made to aid big companies or are targeted to make the most revenue. However, there are not many start-up companies that are inventing things for those individuals who are in need. 
+
+ **Some questions that we will ask ourselves to guide us along the way include:**
+ 
+What impact will the startup have on the hearing and speech impaired community?
+How will we be different from those already trying to do the same thing?
+
+### **External Opportunities**
+
+Co-Marketing - Companies like Apple or Samsung would be a great chance for external opportunities. This app will work great on any mobile device and can be a great tool for everyday use for those that have a hearing or speaking impairment.  
+
+Funding - Federal and State governments may provide an opportunity for funding, as this item will be attempting to benefit the daily life of many. The government may want to invest in our company to provide more tools for the impaired.   
+
+Special conferences to present your product/service - The J.P. Morgan Healthcare Conference is a great way to present our products and services. This conference will give us a chance to put our product in front of investors and it could be a great opportunity to present our product to the market. 
+
+#### **Team**
+Abner -
+
+Abner Chaires serves as the Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and is an avid music enthusiast. 
+
+Aryan - 
+
+Aryan Patel is a computer science major at California State University East bay. 
+
+Immad -
+
+Immad Arshad serves as the head of the IT department. He is in charge of maintaining and manipulating the software of Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity. 
+ 
+Tommy -
+
+Tommy Thai serves as the head of the Software Development of Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
+
