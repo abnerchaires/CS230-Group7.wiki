@@ -21,3 +21,9 @@ It is the Company's policy to comply with all applicable laws, rules and regulat
 Signology is committed to preserve our users trust which requires that each of us respect and protect the privacy and keep all user information confidential since they rely on our product and services.
 
 # **Board Members**
+
+### **Thibault Duchemin** 
+
+Bio: Thibault grew up being the only hearing person in a deaf family, interpreting for them since age 5. After a life-changing trip in India, and a double master in Machine Learning/AI from Ecole des Ponts ParisTech and a Master’s degree in Mechanical Engineering from UC Berkeley, he founded Ava to make the everyday life of 450 million deaf & hard-of-hearing people 24/7 accessible. Today, his team has built the fastest captioning system for any conversation, which lets
+
+
