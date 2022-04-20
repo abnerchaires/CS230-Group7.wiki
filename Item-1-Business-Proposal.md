@@ -36,25 +36,25 @@ Abner
 
 ![abner_chaires](https://user-images.githubusercontent.com/46851784/164328114-c23981d1-bc29-438f-8d28-514e1931c59b.png)
 
-Abner Chaires serves as the CEO and Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and is an avid music enthusiast. 
+Abner Chaires serves as the CEO and Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and spending time with his dog.  
 
 Aryan
 
 ![aryan patel](https://user-images.githubusercontent.com/46851784/164329867-6aa92f1c-014a-4b04-8a7c-efe508aca523.png)
 
-Aryan Patel is a Co-Founder and serves as the Chief Technology Officer at Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
+Aryan Patel serves as the Co-Founder at Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
 
 Immad 
 
 ![immad arshad](https://user-images.githubusercontent.com/46851784/164329886-b4688387-8a69-405f-9129-ab397dd7a886.png)
 
-Immad Arshad is a Co-Founder and serves as the head of the IT department. He is in charge of maintaining and manipulating the software of Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity. 
+Immad Arshad serves as the Co-Founder and Chief Technology Officer at Signology. He is in charge of maintaining and manipulating the software of Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity.  
  
 Tommy
 
 ![tommy thai](https://user-images.githubusercontent.com/46851784/164333949-f27e46ed-c60c-4423-8626-2833089f7448.png)
 
-Tommy Thai is a Co-Founder and serves as the head of the Software Development of Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
+Tommy Thai serves as the Co-Founder and Senior Software Engineer at Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
 
 ## **Strategy**
 
