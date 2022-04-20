@@ -42,7 +42,7 @@ Aryan
 
 ![aryan patel](https://user-images.githubusercontent.com/46851784/164329867-6aa92f1c-014a-4b04-8a7c-efe508aca523.png)
 
-Aryan Patel serves as the Co-Founder at Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
+Aryan Patel serves as the Co-Founder and Chief Innovation Officer at Signology. He manages the process of innovation and implements them in a conscious, inclusive manner. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
 
 Immad 
 
