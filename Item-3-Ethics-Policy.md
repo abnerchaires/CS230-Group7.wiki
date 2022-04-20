@@ -2,11 +2,11 @@
 
 ### **Integrity**
 
-Our reputation as a company that our users can trust is our most valuable asset, and it is up to all of us to make sure that we continually earn that trust. All of our communications and other interactions with our users should increase their trust in us.
+In sign language, communication is direct and respectful. It has integrity. All of our communications and interactions with our users should increase their trust in us because we believe in a culture where everyone speaks their mind, improving accessibility. 
 
-### **Usefulness**
+### **Impact**
 
-Our products, features, and services should make Signology more useful for all our users. We have many different types of users, from individuals to large businesses, but one guiding principle: “Is what we are offering useful?”
+Our products, features, and services should make Signology impactful for all our users. We have many different types of users, from individuals to large businesses, but one guiding principle: “Is what we are offering impactful and serving the needs of our users?”
 
 ### **Transparency**
 
