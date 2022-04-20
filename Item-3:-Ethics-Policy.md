@@ -22,8 +22,12 @@ Signology is committed to preserve our users trust which requires that each of u
 
 # **Board Members**
 
-### **Thibault Duchemin** 
+### **1. Thibault Duchemin** 
 
-Bio: Thibault grew up being the only hearing person in a deaf family, interpreting for them since age 5. After a life-changing trip in India, and a double master in Machine Learning/AI from Ecole des Ponts ParisTech and a Master’s degree in Mechanical Engineering from UC Berkeley, he founded Ava to make the everyday life of 450 million deaf & hard-of-hearing people 24/7 accessible. Today, his team has built the fastest captioning system for any conversation, which lets
+<img width="362" alt="thibault duchemin" src="https://user-images.githubusercontent.com/46851784/164336434-9f80d4a9-fd26-4a2a-a83b-2ed15fd88ac9.png">
+
+Bio: Thibault grew up being the only hearing person in a deaf family, interpreting for them since age 5. After a life-changing trip in India, and a double master in Machine Learning/AI from Ecole des Ponts ParisTech and a Master’s degree in Mechanical Engineering from UC Berkeley, he founded Ava to make the everyday life of 450 million deaf & hard-of-hearing people 24/7 accessible. Today, his team has built the fastest captioning system for any conversation, which lets any individual or organization be fully accessible to deaf/hard-of-hearing people. We chose Thibault to be on our board because of his extensive knowledge on being a data scientist and a project manager along with his business strategy and leadership skills. 
+
+
 
 
