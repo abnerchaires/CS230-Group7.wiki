@@ -42,7 +42,7 @@ Aryan
 
 ![aryan patel](https://user-images.githubusercontent.com/46851784/164329867-6aa92f1c-014a-4b04-8a7c-efe508aca523.png)
 
-Aryan Patel serves as the founder of Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
+Aryan Patel is the founder of Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
 
 Immad 
 
@@ -50,9 +50,9 @@ Immad
 
 Immad Arshad serves as the head of the IT department. He is in charge of maintaining and manipulating the software of Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity. 
  
-Tommy -
-![IMG_20210921_162323](https://user-images.githubusercontent.com/92110957/164074382-a4b55c4f-2d2e-419c-a305-424e47be0078.jpg)
+Tommy
 
+![IMG_20210921_162323](https://user-images.githubusercontent.com/92110957/164074382-a4b55c4f-2d2e-419c-a305-424e47be0078.jpg)
 
 Tommy Thai serves as the head of the Software Development of Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
 
