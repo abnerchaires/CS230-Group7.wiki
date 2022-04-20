@@ -35,7 +35,7 @@ Bio: Thibault grew up being the only hearing person in a deaf family, interpreti
 
 Bio: Pieter grew up in The Netherlands and received both his Bachelor’s and Master’s degree from the Eindhoven University of Technology. He’s been a proud member of the Ava team for the past 8 years and on a mission to bridge communication gaps for people who are deaf/hard-of-hearing and empowering them in their everyday lives. We chose Pieter to be on our board because of his extensive knowledge on start-ups, creative solutions, and project management.
 
-### **2. Skinner Cheng (CTO & Co-Founder at Ava)**
+### **3. Skinner Cheng (CTO & Co-Founder at Ava)**
 
 <img width="395" alt="skinner cheng" src="https://user-images.githubusercontent.com/46851784/164336459-25b521d3-f661-4e46-95f1-ceae5c69fcb8.png">
 
