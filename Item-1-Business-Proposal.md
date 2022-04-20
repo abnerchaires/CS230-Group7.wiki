@@ -32,7 +32,7 @@ Special conferences to present your product/service - The J.P. Morgan Healthcare
 
 ## **Team**
 
-Abner -
+Abner
 
 ![abner_chaires](https://user-images.githubusercontent.com/46851784/164328114-c23981d1-bc29-438f-8d28-514e1931c59b.png)
 
