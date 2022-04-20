@@ -32,6 +32,7 @@ Special conferences to present your product/service - The J.P. Morgan Healthcare
 
 ## **Team**
 Abner -
+![abner_chaires](https://user-images.githubusercontent.com/46851784/164328114-c23981d1-bc29-438f-8d28-514e1931c59b.png)
 
 Abner Chaires serves as the Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and is an avid music enthusiast. 
 
