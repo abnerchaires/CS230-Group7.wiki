@@ -8,9 +8,9 @@ We want every worker and customer to feel a sense of belonging, enough to speak 
 
 # Summary 
 
-        1. Equality
+        1. Unity
 
-        2. Communicative
+        2. Authenticity
 
         3. Innovative
 
@@ -18,4 +18,4 @@ We want every worker and customer to feel a sense of belonging, enough to speak 
 
         5. Teamwork
 
-        6. Fun
+        6. Integrity
