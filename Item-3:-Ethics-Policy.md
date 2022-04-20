@@ -1,22 +1,22 @@
 # **Core Items**
 
-### **Integrity**
+### **1. Integrity**
 
 In sign language, communication is direct and respectful. It has integrity. All of our communications and interactions with our users should increase their trust in us because we believe in a culture where everyone speaks their mind, improving accessibility. 
 
-### **Impact**
+### **2. Impact**
 
 Our products, features, and services should make Signology impactful for all our users. We have many different types of users, from individuals to large businesses, but one guiding principle: “Is what we are offering impactful and serving the needs of our users?”
 
-### **Transparency**
+### **3. Transparency**
 
 We believe in having conversations about office politics whether it be its’ practices, policies, meetings, or other interactions. Making cultural change requires conscious effort and deliberate actions to achieve a true holistic transparent work culture. 
 
-### **Compliance**
+### **4. Compliance**
 
 It is the Company's policy to comply with all applicable laws, rules and regulations. It is the personal responsibility of each Signology employee to adhere to the standards and restrictions imposed by those laws, rules and regulations. 
 
-### **Privacy and Confidentiality** 
+### **5. Privacy and Confidentiality** 
 
 Signology is committed to preserve our users trust which requires that each of us respect and protect the privacy and keep all user information confidential since they rely on our product and services.
 
