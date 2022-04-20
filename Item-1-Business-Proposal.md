@@ -41,7 +41,9 @@ Abner Chaires serves as the Director of Strategic Partnerships at Signology, wor
 
 Aryan - 
 
-Aryan Patel is a computer science major at California State University East bay. 
+![aryan patel](https://user-images.githubusercontent.com/46851784/164328862-0cca2787-b028-4525-93bd-e6e4f4fb8da1.png)
+
+Aryan Patel serves as the founder of Signology. He was inspired when he went to Cambodia for community service of disabled people where he lived with them for more than 2 years. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
 
 Immad -
 
