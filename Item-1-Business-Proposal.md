@@ -52,7 +52,7 @@ Immad Arshad is a Co-Founder and serves as the head of the IT department. He is 
  
 Tommy
 
-![IMG_20210921_162323](https://user-images.githubusercontent.com/92110957/164074382-a4b55c4f-2d2e-419c-a305-424e47be0078.jpg)
+![tommy thai](https://user-images.githubusercontent.com/46851784/164333949-f27e46ed-c60c-4423-8626-2833089f7448.png)
 
 Tommy Thai is a Co-Founder and serves as the head of the Software Development of Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
 
