@@ -3,19 +3,19 @@
 ## **Long-Term Vision Statement**
  **What are the goals? -** 
 
-Our goal is to build an app which will bridge the gap between deaf/hard-of-hearing and hearing communities. By creating this app, it will allow people with these disabilities to communicate efficiently and meaningfully with their friends, family and peers. 
+Our goal is to build an app which will bridge the communication gap between deaf/hard-of-hearing and hearing communities through advanced speech and mobile technologies. By creating this app, it will allow people with these disabilities to communicate efficiently and meaningfully with their friends, family and peers. 
 
  **Where did your idea come from? - **
 
-Our idea came from a need for communication. We are social beings and most people are not familiar with sign language nor do they understand its important role it plays among these underrepresented groups in society. Deaf/hard-of-hearing communities have a hard time communicating in the general population so we figured why not remove the problem as a whole and create an app which could instantly translate words into sign language in real time fluently, and vice versa, minimizing the communication barriers and effectively increasing the inclusivity of the deaf/hard-of-hearing communities. 
+Our idea came from the importance of communicating amongst one another. Most people are not familiar with sign language nor do they understand its important role it plays among these underrepresented groups in society. Deaf/hard-of-hearing communities have a hard time communicating in the general population so we figured why not remove the problem as a whole and create an app which could instantly translate words into sign language in real time fluently, and vice versa, minimizing the communication barriers and effectively increasing the inclusivity of the deaf/hard-of-hearing communities. 
 
  **What is the purpose, values and mission?**
 
-Our purpose is to create a better environment for those with hearing impairments, we want everyone to be able to speak freely as they want and to speak to anyone they want. We value everyone’s abilities, we want to provide enough resources for those that need them. 
+Our purpose is to build products which truly make a difference in people's lives and empower the deaf/hard-of-hearing communities with these technologies along the way. 
 
 Our mission is to bridge the communication gap between deaf/hard-of-hearing communities with the general population. 
 
-The value of this company is to help people who are most hindered by the power of communication in the modern age. Most inventions are made to aid big companies and generate the most revenue. However, there are not many start-up companies which are innovating their products to assist the deaf/hard-of-hearing communities. This makes us stand out from the rest of the start-up companies because not only are we providing a vital product but an essential aid to strengthen their communication methods. Communication matters in all forms which is why we believe our company is valued at a higher degree than the rest. 
+The value of this company is to help people who are most hindered by the power of communication in the modern age. Most inventions are made to aid big companies and generate the most revenue. However, there are not many start-up companies which are innovating their products to assist the deaf/hard-of-hearing communities. This makes us stand out from the rest of the start-up companies because not only are we providing a vital product but an essential aid to strengthen their communication methods. Communication matters in all forms which is why we see our company at a higher degree compared to the rest. 
 
  **Some questions that we will ask ourselves to guide us along the way include:**
  
