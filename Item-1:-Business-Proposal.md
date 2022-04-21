@@ -1,6 +1,9 @@
 # **Company Name**
-  Signology
+
+  *Signology*
+
 ## **Long-Term Vision Statement**
+
  **What are the goals? -** 
 
 Our goal is to build an app which will bridge the communication gap between deaf/hard-of-hearing and hearing communities through advanced speech and mobile technologies. By creating this app, it will allow people with these disabilities to communicate efficiently and meaningfully with their friends, family and peers. 
