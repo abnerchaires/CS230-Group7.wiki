@@ -2,11 +2,11 @@
 
 ## **Long-Term Vision Statement**
 
- **What are the goals? -** 
+ **What are the goals?** 
 
 Our goal is to build an app which will bridge the communication gap between deaf/hard-of-hearing and hearing communities through advanced speech and mobile technologies. By creating this app, it will allow people with these disabilities to communicate efficiently and meaningfully with their friends, family and peers. 
 
- **Where did your idea come from? - **
+ **Where did your idea come from?**
 
 Our idea came from the importance of communicating amongst one another. Most people are not familiar with sign language nor do they understand its important role it plays among these underrepresented groups in society. Deaf/hard-of-hearing communities have a hard time communicating in the general population so we figured why not remove the problem as a whole and create an app which could instantly translate words into sign language in real time fluently, and vice versa, minimizing the communication barriers and effectively increasing the inclusivity of the deaf/hard-of-hearing communities. 
 
