@@ -13,13 +13,13 @@ Our idea came from a need. A lot of people do not know sign language and may nev
 
 Our purpose is to create a better environment for those with hearing impairments, we want everyone to be able to speak freely as they want and to speak to anyone they want. We value everyone’s abilities, we want to provide enough resources for those that need them. 
 
-Our mission is to decrease the difficulty of communication for those who are less fortunate. 
+Our mission is to decrease the difficulty of communication for underrepresented groups such as deaf/hard-of-hearing. 
 
-The value of this company is to help those who are in need. Most inventions are made to aid big companies or are targeted to make the most revenue. However, there are not many start-up companies that are inventing things for those individuals who are in need. 
+The value of this company is to help people who are most hindered by the power of communication in the modern age. Most inventions are made to aid big companies and generate the most revenue. However, there are not many start-up companies which are innovating their products to assist the deaf/hard-of-hearing communities. This makes us stand out from the rest of the start-up companies because not only are we providing a vital product but an essential aid to strengthen their communication methods. Communication matters in all forms which is why we believe our company is valued at a higher degree than the rest. 
 
  **Some questions that we will ask ourselves to guide us along the way include:**
  
-What impact will the startup have on the hearing and speech impaired community?
+What impact will the startup have on the deaf and hard-of-hearing community?
 How will we be different from those already trying to do the same thing?
 
 ## **External Opportunities**
