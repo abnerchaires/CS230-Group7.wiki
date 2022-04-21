@@ -56,7 +56,7 @@ Tommy
 
 ![tommy thai](https://user-images.githubusercontent.com/46851784/164333949-f27e46ed-c60c-4423-8626-2833089f7448.png)
 
-Tommy Thai serves as the Co-Founder and Senior Software Engineer at Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly with his team.
+Tommy Thai serves as the Co-Founder and Senior Software Engineer at Signology, working with a team to provide resources and accessibility for those with hearing impairments. Tommy is a Computer Science Major at California State University East Bay. Having worked with many different teams in the Computer Science and Recreation fields, he is able to communicate openly and work effectively with his team.
 
 ## **Strategy**
 
