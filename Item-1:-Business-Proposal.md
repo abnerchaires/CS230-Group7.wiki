@@ -1,6 +1,4 @@
-# **Company Name**
-
-  *Signology*
+# **Company Name: Signology**
 
 ## **Long-Term Vision Statement**
 
