@@ -13,13 +13,14 @@ Our idea came from a need for communication. Most people are not familiar with s
 
 Our purpose is to create a better environment for those with hearing impairments, we want everyone to be able to speak freely as they want and to speak to anyone they want. We value everyone’s abilities, we want to provide enough resources for those that need them. 
 
-Our mission is to decrease the difficulty of communication for underrepresented groups such as deaf/hard-of-hearing. 
+Our mission is to bridge the communication gap between deaf/hard-of-hearing communities with the general population. 
 
 The value of this company is to help people who are most hindered by the power of communication in the modern age. Most inventions are made to aid big companies and generate the most revenue. However, there are not many start-up companies which are innovating their products to assist the deaf/hard-of-hearing communities. This makes us stand out from the rest of the start-up companies because not only are we providing a vital product but an essential aid to strengthen their communication methods. Communication matters in all forms which is why we believe our company is valued at a higher degree than the rest. 
 
  **Some questions that we will ask ourselves to guide us along the way include:**
  
 What impact will the startup have on the deaf and hard-of-hearing community?
+
 How will we be different from those already trying to do the same thing?
 
 ## **External Opportunities**
@@ -42,7 +43,7 @@ Aryan
 
 ![aryan patel](https://user-images.githubusercontent.com/46851784/164329867-6aa92f1c-014a-4b04-8a7c-efe508aca523.png)
 
-Aryan Patel serves as the Co-Founder and Chief Innovation Officer at Signology. He manages the process of innovation and implements them in a conscious, inclusive manner. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. Aryan’s experience can help improve the lives of millions of people using technology.
+Aryan Patel serves as the Co-Founder and Chief Innovation Officer at Signology. He manages the process of innovation and implements them in a conscious, inclusive manner. Aryan’s has helped improve the lives of millions of deaf/hard-of-hearing communities with the innovative methods taken at Signology. Aryan is a student at California State University East Bay pursuing his bachelor's degree in Computer Science and has experience of over 3 years in the software industry. 
 
 Immad 
 
