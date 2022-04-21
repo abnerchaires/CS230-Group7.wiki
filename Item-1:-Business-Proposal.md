@@ -7,7 +7,7 @@ Our goal is to build an app which will bridge the gap between deaf/hard-of-heari
 
  **Where did your idea come from? - **
 
-Our idea came from a need for communication. Most people are not familiar with sign language nor do they understand its important role it plays among these underrepresented groups in society. Deaf/hard-of-hearing communities have a hard time communicating in the general population so we figured why not remove the problem as a whole and create an app which could instantly translate words into sign language in real time fluently, and vice versa, minimizing the communication barriers and effectively increasing the inclusivity of the deaf/hard-of-hearing communities. 
+Our idea came from a need for communication. We are social beings and most people are not familiar with sign language nor do they understand its important role it plays among these underrepresented groups in society. Deaf/hard-of-hearing communities have a hard time communicating in the general population so we figured why not remove the problem as a whole and create an app which could instantly translate words into sign language in real time fluently, and vice versa, minimizing the communication barriers and effectively increasing the inclusivity of the deaf/hard-of-hearing communities. 
 
  **What is the purpose, values and mission?**
 
