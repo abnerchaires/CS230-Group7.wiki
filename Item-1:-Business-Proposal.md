@@ -37,7 +37,7 @@ Abner
 
 ![abner_chaires](https://user-images.githubusercontent.com/46851784/164328114-c23981d1-bc29-438f-8d28-514e1931c59b.png)
 
-Abner Chaires serves as the CEO and Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors, closely working together to achieve long-term goals and objectives. He brings his creativity, organizational, and analytical skills to the table and puts them to work effortlessly at Signology. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay located in Hayward, CA. Whenever he’s not building strategic partnerships, Abner enjoys riding his motorcycle and spending time with his dog.  
+Abner Chaires serves as the CEO and Director of Strategic Partnerships at Signology, working to build strong relationships with clients and vendors and closely working together with the team to achieve long-term goals and objectives. Abner grew up with a deaf brother and saw the harsh realities his brother faced from a really young age and decided to do something about it. Abner also supports the IT and Software Development teams to implement policies and procedures to boost project productivity, as well as developing techniques to attract potential clients. Abner, who has 6+ years of IT experience, is currently a junior finishing his Computer Science degree at California State University, East Bay. 
 
 Aryan
 
