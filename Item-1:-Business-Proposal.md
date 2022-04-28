@@ -1,6 +1,6 @@
 # **Company Name: Signology**
 
-Slogan: "Bridging communication one gesture at a time"
+Slogan: _"Bridging communication one gesture at a time"_
 
 ## **Long-Term Vision Statement**
 
