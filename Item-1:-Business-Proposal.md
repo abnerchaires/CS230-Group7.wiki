@@ -50,7 +50,7 @@ Immad
 
 ![immad arshad](https://user-images.githubusercontent.com/46851784/164329886-b4688387-8a69-405f-9129-ab397dd7a886.png)
 
-Immad Arshad serves as the Co-Founder and Chief Technology Officer at Signology. He is in charge of maintaining and manipulating the software of Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity.  
+Immad Arshad serves as the Co-Founder and Chief Technology Officer at Signology. He is in charge of maintaining and manipulating the software at Signology. Immad is a student from California State East Bay. He is majoring in Computer Science. Immad has experience in the software industry for the past 5 years. Immad’s experience can improve the software’s efficiency and productivity.  
  
 Tommy
 
